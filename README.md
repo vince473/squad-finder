@@ -56,7 +56,7 @@ Built in days. Launched when gamers were ready for it.
 
 ## How it's built
 
-Squad Finder was designed and shipped by a small team working with AI: a founder, a game designer, and AI agents for building, testing, design and launch.
+Squad Finder was designed and shipped by a small team: a founder and a game designer, with VCA handling the build, testing, design and launch.
 
 | Layer | Technology |
 | --- | --- |
@@ -64,7 +64,6 @@ Squad Finder was designed and shipped by a small team working with AI: a founder
 | UI | Tailwind CSS, shadcn/ui |
 | Back end | Lovable Cloud (Postgres database, sign-in, server functions) |
 | Payments | PayPal checkout and subscriptions |
-| Built with | Lovable, plus a team of AI agents |
 | Hosting | squadfinder.vca-os.com |
 
 See **[ARCHITECTURE.md](ARCHITECTURE.md)** for a diagram of how the pieces talk to each other.
