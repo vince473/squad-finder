@@ -54,6 +54,22 @@ Built in days. Launched when gamers were ready for it.
 | Dec 2026 | Payments go live. The first real subscription is paid, then refunded, and the whole cycle runs end to end automatically with no human touching it. |
 | Dec 2026 | Launch link shared with a Discord community of 36,000+ gamers, going into the new year. |
 
+## Problems we solved
+
+Four problems most builders run into, and how Squad Finder handles them. Every claim here is live in production.
+
+**1. The last-seat race.**
+Two players tap the last open spot in the same second. Who gets in? One. Every time. Joining locks that squad in the database, seats one player and closes the door, so a squad can never overfill.
+
+**2. The 60-second handoff.**
+When a player drops, the open seat is held for the next player in line for 60 seconds. If they don't claim it, the offer moves to the next person. No seat sits empty, and nobody grabs one they weren't offered.
+
+**3. Payments that unlock only when they're verified.**
+Nothing unlocks because the browser says "I paid." Access changes only when PayPal sends a signed event and the signature checks out, and each event is processed exactly once, even if PayPal sends it twice. In our live test, a real payment unlocked the account in 5 seconds. When it was refunded, access shut itself off with no human touching it.
+
+**4. Buttons that die inside TikTok and Instagram.**
+Most players open Squad Finder from a link inside an app. Some of those in-app browsers silently skip pop-up "Are you sure?" boxes, so a Cancel or Leave button can look like it does nothing. Every confirmation in Squad Finder is an in-page dialog instead, and it works the same in every browser.
+
 ## How it's built
 
 Squad Finder was designed and shipped by a small team: a founder and a game designer, with VCA handling the build, testing, design and launch.
