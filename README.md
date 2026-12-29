@@ -44,15 +44,15 @@ Nathan brought the problem to Vince Carol. Vince's answer: "That's not a post. T
 
 ## Build timeline
 
-From a gamer's problem to a live product taking real payments.
+Built in days. Launched when gamers were ready for it.
 
 | Date | Milestone |
 | --- | --- |
 | Oct 21, 2026 | Nathan brings the problem. A clickable prototype is built the same day. |
-| Oct 22, 2026 | Production build starts. |
-| Oct to Dec 2026 | Session board, squad rooms, ratings, profiles, crossplay and the game-template system built and tested. |
+| Oct 22, 2026 | Production build starts. Within days, the board, squad rooms, ratings, profiles, crossplay and game templates are built. |
+| Oct to Dec 2026 | Launch held on purpose, on Nathan's call: the best moment is the holiday season, when the new games drop and players have time to play. |
 | Dec 2026 | Payments go live. The first real subscription is paid, then refunded, and the whole cycle runs end to end automatically with no human touching it. |
-| Dec 2026 | Launch link shared with a Discord community of 36,000+ gamers. |
+| Dec 2026 | Launch link shared with a Discord community of 36,000+ gamers, going into the new year. |
 
 ## How it's built
 
