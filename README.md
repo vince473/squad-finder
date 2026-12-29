@@ -64,6 +64,7 @@ Squad Finder was designed and shipped by a small team: a founder and a game desi
 | UI | Tailwind CSS, shadcn/ui |
 | Back end | Lovable Cloud (Postgres database, sign-in, server functions) |
 | Payments | PayPal checkout and subscriptions |
+| Built with | Lovable, Claude Code |
 | Hosting | squadfinder.vca-os.com |
 
 See **[ARCHITECTURE.md](ARCHITECTURE.md)** for a diagram of how the pieces talk to each other.
